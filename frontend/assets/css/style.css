@@ -1,0 +1,158 @@
+:root {
+  --marma-primary: #1f4d3a;
+  --marma-primary-dark: #153628;
+  --marma-primary-soft: #e6f0eb;
+  --marma-accent: #b5652c;
+  --marma-accent-soft: #f8ebe2;
+  --marma-bg: #faf7f2;
+  --marma-surface: #ffffff;
+  --marma-border: #e2dcd1;
+  --marma-text: #1e2923;
+  --marma-muted: #5a665f;
+  --marma-font-sans: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  --marma-font-devanagari: "Noto Sans Devanagari", "Kohinoor Devanagari", "Nirmala UI", "Mangal", sans-serif;
+  --marma-radius: 0.75rem;
+  --marma-shadow: 0 4px 18px rgba(31, 77, 58, 0.08);
+}
+
+body {
+  font-family: var(--marma-font-sans);
+  background-color: var(--marma-bg);
+  color: var(--marma-text);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+.sanskrit-text {
+  font-family: var(--marma-font-devanagari);
+  font-size: 1.25rem;
+  line-height: 1.85;
+  color: var(--marma-primary-dark);
+  white-space: pre-line;
+}
+
+.sanskrit-heading {
+  font-family: var(--marma-font-devanagari);
+  font-weight: 600;
+}
+
+.navbar-marma {
+  background-color: var(--marma-primary);
+  border-bottom: 3px solid var(--marma-accent);
+}
+
+.navbar-marma .navbar-brand,
+.navbar-marma .nav-link {
+  color: #ffffff;
+}
+
+.navbar-marma .nav-link:hover,
+.navbar-marma .nav-link:focus,
+.navbar-marma .nav-link.active {
+  color: #f4d6be;
+}
+
+.btn-marma {
+  background-color: var(--marma-primary);
+  border-color: var(--marma-primary);
+  color: #ffffff;
+}
+
+.btn-marma:hover,
+.btn-marma:focus {
+  background-color: var(--marma-primary-dark);
+  border-color: var(--marma-primary-dark);
+  color: #ffffff;
+}
+
+.btn-outline-marma {
+  border-color: var(--marma-primary);
+  color: var(--marma-primary);
+}
+
+.btn-outline-marma:hover,
+.btn-outline-marma:focus {
+  background-color: var(--marma-primary);
+  color: #ffffff;
+}
+
+.card-marma {
+  background-color: var(--marma-surface);
+  border: 1px solid var(--marma-border);
+  border-radius: var(--marma-radius);
+  box-shadow: var(--marma-shadow);
+}
+
+.badge-marma {
+  background-color: var(--marma-primary-soft);
+  color: var(--marma-primary-dark);
+  font-weight: 600;
+}
+
+.badge-accent {
+  background-color: var(--marma-accent-soft);
+  color: #7d4016;
+  font-weight: 600;
+}
+
+.hero-section {
+  background: linear-gradient(135deg, #1f4d3a 0%, #2a634b 60%, #376f56 100%);
+  color: #ffffff;
+  border-bottom: 4px solid var(--marma-accent);
+}
+
+.sidebar-nav {
+  background-color: var(--marma-surface);
+  border: 1px solid var(--marma-border);
+  border-radius: var(--marma-radius);
+}
+
+.sidebar-nav .list-group-item.active {
+  background-color: var(--marma-primary);
+  border-color: var(--marma-primary);
+  color: #ffffff;
+}
+
+.shloka-card {
+  background-color: #fffdf9;
+  border: 1px solid var(--marma-border);
+  border-left: 4px solid var(--marma-accent);
+  border-radius: var(--marma-radius);
+}
+
+.audio-controls-bar {
+  background-color: var(--marma-primary-soft);
+  border-radius: 0.5rem;
+  padding: 0.75rem 1rem;
+}
+
+.audio-progress {
+  accent-color: var(--marma-primary);
+  cursor: pointer;
+}
+
+.footer-marma {
+  background-color: #163729;
+  color: #dbe6e0;
+  border-top: 3px solid var(--marma-accent);
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--marma-accent);
+  color: #ffffff;
+  padding: 0.5rem 1rem;
+  z-index: 1050;
+}
+
+.skip-link:focus {
+  left: 0.5rem;
+  top: 0.5rem;
+}

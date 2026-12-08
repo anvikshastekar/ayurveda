@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive SVG Anatomy — Ayurveda Marma Vidya</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/responsive.css">
+  <link rel="stylesheet" href="../assets/css/anatomy.css">
+</head>
+<body data-page="anatomy">
+  <div id="site-header"></div>
+
+  <main id="main-content" class="container py-4">
+    <div id="anatomyAlerts" aria-live="polite"></div>
+
+    <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-3 anatomy-toolbar">
+      <div>
+        <h1 class="h3 mb-1">Interactive 2D Marma Anatomy</h1>
+        <p class="text-muted small mb-0">Hover over hotspots to preview, or click / press Enter to inspect classical Marma details and shloka audio.</p>
+      </div>
+      <div class="btn-group" role="group" aria-label="Body diagram view switcher">
+        <button type="button" class="btn btn-marma" data-view-switch="front">Front View</button>
+        <button type="button" class="btn btn-outline-marma" data-view-switch="back">Back View</button>
+        <button type="button" class="btn btn-outline-marma" data-view-switch="hand">Hand View</button>
+      </div>
+    </div>
+
+    <div class="row g-3 mb-4">
+      <div class="col-md-6">
+        <label for="anatomySearchInput" class="form-label small text-muted mb-1">Search Marma</label>
+        <input type="search" id="anatomySearchInput" class="form-control" placeholder="Filter by Sanskrit, transliteration, or code...">
+      </div>
+      <div class="col-md-6">
+        <label for="anatomyRegionFilter" class="form-label small text-muted mb-1">Filter by Body Region</label>
+        <select id="anatomyRegionFilter" class="form-select"></select>
+      </div>
+    </div>
+
+    <div class="row g-4 anatomy-layout">
+      <div class="col-lg-6">
+        <div id="anatomyStage" class="anatomy-stage">
+          <div id="anatomyTooltip" class="anatomy-tooltip d-none" role="status"></div>
+          <div id="anatomySvgContainer" class="anatomy-svg-container"></div>
+        </div>
+        <p id="anatomyEmptyNotice" class="anatomy-empty-overlay mt-2 mb-0 d-none">
+          No active hotspots are mapped for this view yet. Add verified hotspots in the Content &amp; Admin Studio.
+        </p>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="card card-marma p-3 mb-3">
+          <h2 class="h6 text-uppercase text-muted mb-2">Matching Marmas</h2>
+          <div id="anatomyMarmaList" class="list-group list-group-flush"></div>
+        </div>
+
+        <section id="anatomyDetailPanel" class="card card-marma p-4" aria-live="polite">
+          <h2 class="h5 mb-2">Select a Marma Point</h2>
+          <p class="text-muted mb-0">Click any hotspot on the anatomy diagram or select a Marma from the list above to view its classical description and listen to its Sanskrit shloka.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/audio-player.js"></script>
+  <script src="../assets/js/anatomy.js"></script>
+</body>
+</html>

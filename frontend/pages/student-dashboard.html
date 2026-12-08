@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard — Ayurveda Marma Vidya</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/responsive.css">
+</head>
+<body data-page="student-dashboard">
+  <div id="site-header"></div>
+
+  <main id="main-content" class="container py-4">
+    <div class="row g-4">
+      <div class="col-lg-3">
+        <div id="site-sidebar"></div>
+      </div>
+
+      <div class="col-lg-9">
+        <div id="dashboardAlerts" aria-live="polite"></div>
+
+        <section class="card card-marma p-4 mb-4">
+          <div class="d-flex flex-wrap justify-content-between align-items-center gap-3">
+            <div>
+              <h1 id="studentWelcome" class="h3 mb-1">Student Dashboard</h1>
+              <p class="text-muted mb-0">Browse body regions, search Marma points, and listen to verified Sanskrit shloka recordings.</p>
+            </div>
+            <a href="anatomy.html" class="btn btn-marma">Launch Interactive Anatomy</a>
+          </div>
+        </section>
+
+        <section class="mb-4" aria-labelledby="regionsHeading">
+          <h2 id="regionsHeading" class="h5 mb-3">Body Regions</h2>
+          <div id="regionsSummaryRow" class="row g-3"></div>
+        </section>
+
+        <section class="card card-marma p-4" aria-labelledby="directoryHeading">
+          <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-3">
+            <h2 id="directoryHeading" class="h5 mb-0">Marma Directory</h2>
+            <form id="dashboardSearchForm" class="d-flex flex-wrap gap-2" role="search">
+              <label for="dashboardSearchInput" class="visually-hidden">Search Marma by name</label>
+              <input type="search" id="dashboardSearchInput" class="form-control form-control-sm" placeholder="Search Marma name...">
+              <label for="dashboardRegionFilter" class="visually-hidden">Filter by body region</label>
+              <select id="dashboardRegionFilter" class="form-select form-select-sm"></select>
+              <button type="submit" class="btn btn-sm btn-marma">Search</button>
+            </form>
+          </div>
+          <div id="marmaDirectoryContainer"></div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

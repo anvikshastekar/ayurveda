@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 64" role="img" aria-label="Ayurveda Topic">
+  <rect width="96" height="64" rx="8" fill="#fbf6ea"/>
+  <path d="M18 16c9-3 20-2 30 4 10-6 21-7 30-4v32c-9-3-20-2-30 4-10-6-21-7-30-4V16z" fill="#fffdf8" stroke="#6e1515" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M48 20v32" stroke="#c89f58" stroke-width="2" stroke-linecap="round"/>
+  <path d="M25 25h15M25 32h15M25 39h12M56 25h15M56 32h15M56 39h12" stroke="#c89f58" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

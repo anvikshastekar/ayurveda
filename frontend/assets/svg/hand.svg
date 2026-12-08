@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 460" role="img" aria-labelledby="handViewTitle handViewDesc" data-view="hand">
+  <title id="handViewTitle">Human Hand Anatomical Canvas</title>
+  <desc id="handViewDesc">Neutral human hand silhouette canvas awaiting verified client-approved Marma SVG hotspot overlays.</desc>
+  <g id="hand-silhouette" fill="#f3ede2" stroke="#5a665f" stroke-width="2" stroke-linejoin="round">
+    <path d="M135 420 L130 330 L96 270 Q84 250 98 242 Q110 236 125 258 L142 282 L138 145 Q138 125 152 125 Q166 125 166 145 L170 245 L175 105 Q175 84 190 84 Q205 84 205 105 L205 242 L214 118 Q214 98 228 98 Q242 98 242 118 L236 250 L248 158 Q250 140 263 142 Q276 144 274 164 L256 320 L246 420 Z" />
+  </g>
+  <text x="180" y="446" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#5a665f">Hand Detail View</text>
+  <g id="marma-hotspots-layer"></g>
+</svg>

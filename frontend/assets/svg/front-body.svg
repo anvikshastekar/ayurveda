@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 720" role="img" aria-labelledby="frontBodyTitle frontBodyDesc" data-view="front">
+  <title id="frontBodyTitle">Human Body Anterior (Front) Anatomical Canvas</title>
+  <desc id="frontBodyDesc">Neutral anterior human silhouette canvas awaiting verified client-approved Marma SVG hotspot overlays.</desc>
+  <g id="body-silhouette" fill="#f3ede2" stroke="#5a665f" stroke-width="2" stroke-linejoin="round">
+    <!-- Head & Neck -->
+    <ellipse cx="200" cy="72" rx="34" ry="44" />
+    <path d="M184 113 L184 138 L216 138 L216 113 Z" />
+    <!-- Torso -->
+    <path d="M132 148 Q200 132 268 148 L256 265 L246 365 L154 365 L144 265 Z" />
+    <!-- Left & Right Arms -->
+    <path d="M132 148 L104 245 L88 345 L108 350 L126 258 L142 182 Z" />
+    <path d="M268 148 L296 245 L312 345 L292 350 L274 258 L258 182 Z" />
+    <!-- Hands -->
+    <ellipse cx="95" cy="368" rx="14" ry="24" />
+    <ellipse cx="305" cy="368" rx="14" ry="24" />
+    <!-- Pelvis & Legs -->
+    <path d="M154 365 L196 365 L186 525 L178 655 L150 655 L152 520 Z" />
+    <path d="M204 365 L246 365 L248 520 L250 655 L222 655 L214 525 Z" />
+    <!-- Feet -->
+    <ellipse cx="163" cy="672" rx="18" ry="12" />
+    <ellipse cx="237" cy="672" rx="18" ry="12" />
+  </g>
+  <g id="anatomical-guides" stroke="#c8bfb0" stroke-width="1" stroke-dasharray="4 4" fill="none">
+    <line x1="200" y1="24" x2="200" y2="690" />
+    <line x1="120" y1="205" x2="280" y2="205" />
+    <line x1="140" y1="315" x2="260" y2="315" />
+  </g>
+  <text x="200" y="710" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#5a665f">Anterior (Front) View</text>
+  <g id="marma-hotspots-layer"></g>
+</svg>

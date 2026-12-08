@@ -1,0 +1,78 @@
+/* Interactive SVG anatomy viewport and hotspot styles */
+
+.anatomy-stage {
+  position: relative;
+  background-color: #fdfbf7;
+  border: 1px solid var(--marma-border);
+  border-radius: var(--marma-radius);
+  min-height: 540px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  overflow: hidden;
+}
+
+.anatomy-svg-container {
+  width: 100%;
+  max-width: 440px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.anatomy-svg-container svg {
+  width: 100%;
+  height: auto;
+  max-height: 620px;
+  display: block;
+}
+
+.marma-hotspot {
+  fill: rgba(181, 101, 44, 0.35);
+  stroke: #b5652c;
+  stroke-width: 2;
+  cursor: pointer;
+  transition: fill 0.18s ease, stroke 0.18s ease, transform 0.18s ease;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.marma-hotspot:hover,
+.marma-hotspot:focus,
+.marma-hotspot.is-hovered {
+  fill: rgba(181, 101, 44, 0.72);
+  stroke: #1f4d3a;
+  stroke-width: 2.8;
+  transform: scale(1.18);
+  outline: none;
+}
+
+.marma-hotspot.is-selected {
+  fill: rgba(31, 77, 58, 0.85);
+  stroke: #f4d6be;
+  stroke-width: 3;
+  transform: scale(1.22);
+}
+
+.anatomy-tooltip {
+  position: absolute;
+  pointer-events: none;
+  background-color: #153628;
+  color: #ffffff;
+  padding: 0.45rem 0.75rem;
+  border-radius: 0.45rem;
+  font-size: 0.85rem;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18);
+  z-index: 20;
+  max-width: 240px;
+}
+
+.anatomy-tooltip.d-none {
+  display: none;
+}
+
+.anatomy-empty-overlay {
+  font-size: 0.9rem;
+  color: var(--marma-muted);
+}

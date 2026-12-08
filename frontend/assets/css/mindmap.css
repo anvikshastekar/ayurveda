@@ -1,0 +1,466 @@
+/* AyurLearn Mind Maps — Floating Nodes, Branches, Arrows, Animations */
+    /* FLOATING ANIMATED MIND MAPS CSS */
+    @keyframes gentleFloatA {
+
+      0%,
+      100% {
+        transform: translateY(0px) rotate(0deg);
+      }
+
+      50% {
+        transform: translateY(-7px) rotate(0.4deg);
+      }
+    }
+
+    @keyframes gentleFloatB {
+
+      0%,
+      100% {
+        transform: translateY(0px) rotate(0deg);
+      }
+
+      50% {
+        transform: translateY(-9px) rotate(-0.4deg);
+      }
+    }
+
+    @keyframes gentleFloatC {
+
+      0%,
+      100% {
+        transform: translateY(0px);
+      }
+
+      50% {
+        transform: translateY(-6px);
+      }
+    }
+
+    @keyframes centralPulse {
+
+      0%,
+      100% {
+        box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.35), 0 8px 24px rgba(112, 26, 30, 0.14);
+      }
+
+      50% {
+        box-shadow: 0 0 0 10px rgba(212, 175, 55, 0), 0 12px 30px rgba(112, 26, 30, 0.22);
+      }
+    }
+
+    .mindmap-wrapper-inner {
+      background: radial-gradient(circle at center, #ffffff 0%, #fdfbf7 60%, #f5efe2 100%);
+      border: 2px solid var(--gold-accent, #d4af37);
+      border-radius: 20px;
+      padding: 24px 20px;
+      margin-bottom: 24px;
+      box-shadow: 0 8px 24px rgba(40, 26, 20, 0.08);
+      position: relative;
+    }
+
+    .mindmap-center-hub {
+      background: linear-gradient(135deg, #ffffff, #fffcf7);
+      border: 2.5px solid #d4af37;
+      border-radius: 20px;
+      padding: 16px 20px;
+      text-align: center;
+      max-width: 420px;
+      margin: 0 auto 24px auto;
+      animation: centralPulse 4s infinite ease-in-out;
+      box-shadow: 0 8px 24px rgba(112, 26, 30, 0.12);
+    }
+
+    .floating-branch-card {
+      background: #ffffff;
+      border: 1.5px solid #e5dac6;
+      border-radius: 16px;
+      padding: 14px 16px;
+      box-shadow: 0 4px 12px rgba(40, 26, 20, 0.05);
+      cursor: pointer;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .floating-branch-card:hover {
+      transform: translateY(-8px) scale(1.03) !important;
+      box-shadow: 0 14px 28px rgba(112, 26, 30, 0.15) !important;
+      border-color: #d4af37 !important;
+      z-index: 5;
+    }
+
+    .float-anim-1 {
+      animation: gentleFloatA 4.2s ease-in-out infinite 0.1s;
+    }
+
+    .float-anim-2 {
+      animation: gentleFloatB 4.6s ease-in-out infinite 0.5s;
+    }
+
+    .float-anim-3 {
+      animation: gentleFloatC 4.0s ease-in-out infinite 0.9s;
+    }
+
+    .float-anim-4 {
+      animation: gentleFloatA 4.8s ease-in-out infinite 1.3s;
+    }
+
+    .float-anim-5 {
+      animation: gentleFloatB 4.4s ease-in-out infinite 1.7s;
+    }
+
+    .float-anim-6 {
+      animation: gentleFloatC 4.6s ease-in-out infinite 2.1s;
+    }
+
+    .float-anim-7 {
+      animation: gentleFloatA 4.3s ease-in-out infinite 2.5s;
+    }
+
+    .branch-thumb {
+      width: 52px;
+      height: 52px;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 1.5px solid #c99a3e;
+      flex-shrink: 0;
+    }
+
+    .flow-5branch-box {
+      background: #ffffff;
+      border: 1.5px solid #e5dac6;
+      border-radius: 14px;
+      padding: 14px;
+      text-align: center;
+      transition: all 0.25s ease;
+      height: 100%;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    }
+
+    .flow-5branch-box:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+      border-color: #d4af37;
+    }
+
+
+
+    /* ========================================================================
+       MODULE 2: ASTHI SANKHYA FLOATING RADIAL MIND MAP & INTERACTIVE DETAIL
+       ======================================================================== */
+    @keyframes asthiFloat3D {
+      0%, 100% {
+        transform: translate(-50%, -50%) translateY(0px) translateZ(14px) rotateX(4deg) rotateY(-3deg);
+      }
+      50% {
+        transform: translate(-50%, -50%) translateY(-10px) translateZ(28px) rotateX(-4deg) rotateY(3deg);
+      }
+    }
+    @keyframes asthiHub3D {
+      0%, 100% {
+        transform: translate(-50%, -50%) translateZ(36px) scale(1);
+        box-shadow: 0 20px 42px rgba(27, 58, 43, 0.36), 0 0 0 6px rgba(212, 175, 55, 0.16), inset 0 6px 14px rgba(255, 255, 255, 0.22);
+      }
+      50% {
+        transform: translate(-50%, -50%) translateZ(52px) scale(1.03);
+        box-shadow: 0 28px 54px rgba(27, 58, 43, 0.44), 0 0 0 12px rgba(212, 175, 55, 0.22), inset 0 6px 18px rgba(255, 255, 255, 0.3);
+      }
+    }
+    @keyframes asthiOrbitSpin {
+      0% { transform: translate(-50%, -50%) rotateX(62deg) rotateZ(0deg); }
+      100% { transform: translate(-50%, -50%) rotateX(62deg) rotateZ(360deg); }
+    }
+    @keyframes asthiDashFlow {
+      to { stroke-dashoffset: -28; }
+    }
+    .asthi-hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.85fr;
+      gap: 24px;
+      align-items: center;
+    }
+    @media (max-width: 860px) {
+      .asthi-hero-grid { grid-template-columns: 1fr; }
+    }
+    .asthi-tradition-cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin: 16px 0 18px 0;
+    }
+    @media (max-width: 640px) {
+      .asthi-tradition-cards { grid-template-columns: 1fr; }
+    }
+    .asthi-tradition-box {
+      border-radius: 12px;
+      padding: 12px 14px;
+      border: 1px solid rgba(200, 159, 88, 0.35);
+    }
+    .asthi-tradition-box.t360 { background: #edf5f0; border-color: #b7dec7; }
+    .asthi-tradition-box.t300 { background: #fbf4e4; border-color: #ebd5a7; }
+
+    .asthi-mindmap-stage {
+      position: relative;
+      width: 100%;
+      height: 580px;
+      background:
+        radial-gradient(ellipse at 50% 52%, rgba(255, 252, 244, 0.98) 0%, rgba(246, 236, 212, 0.85) 55%, rgba(232, 215, 178, 0.78) 100%);
+      border: 1.5px solid var(--gold-border);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: inset 0 4px 28px rgba(139, 111, 71, 0.14), 0 18px 38px rgba(74, 44, 24, 0.12);
+      perspective: 850px;
+      transform-style: preserve-3d;
+    }
+    .asthi-mindmap-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 4;
+    }
+    .asthi-flow-line {
+      stroke-dasharray: 9 5;
+      animation: asthiDashFlow 1.6s linear infinite;
+    }
+    .asthi-orbit-ring {
+      position: absolute;
+      left: 50%;
+      top: 49%;
+      width: 245px;
+      height: 245px;
+      border-radius: 50%;
+      border: 2px dashed rgba(212, 175, 55, 0.45);
+      box-shadow: 0 0 24px rgba(212, 175, 55, 0.18);
+      pointer-events: none;
+      z-index: 3;
+      transform: translate(-50%, -50%) rotateX(62deg);
+      animation: asthiOrbitSpin 16s linear infinite;
+    }
+    .asthi-center-hub {
+      position: absolute;
+      left: 50%;
+      top: 49%;
+      width: 158px;
+      height: 158px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 32% 28%, #3a7558 0%, #244a37 52%, #132a1e 100%);
+      border: 3px solid #e5c158;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #fffaf0;
+      z-index: 6;
+      padding: 10px;
+      transform: translate(-50%, -50%);
+      box-shadow:
+        0 26px 46px rgba(19, 42, 30, 0.36),
+        0 10px 18px rgba(74, 44, 24, 0.22),
+        inset 0 3px 8px rgba(255, 250, 240, 0.35),
+        inset 0 -6px 14px rgba(0, 0, 0, 0.38);
+      animation: asthiHub3D 4.2s ease-in-out infinite;
+    }
+    .asthi-center-hub img {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid #f5d77f;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.35);
+      margin-bottom: 5px;
+    }
+    .asthi-node {
+      position: absolute;
+      width: 206px;
+      padding: 11px 13px;
+      border-radius: 15px;
+      background: linear-gradient(160deg, #ffffff 0%, #fbf7ec 100%);
+      border: 1.5px solid rgba(200, 159, 88, 0.6);
+      border-bottom: 5px solid rgba(168, 132, 76, 0.78);
+      box-shadow:
+        0 24px 38px rgba(74, 44, 24, 0.18),
+        0 10px 16px rgba(74, 44, 24, 0.10),
+        inset 0 1px 0 rgba(255, 255, 255, 0.95);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      z-index: 5;
+      transform: translate(-50%, -50%);
+      transform-style: preserve-3d;
+      animation: asthiFloat3D 4.6s ease-in-out infinite;
+    }
+    .asthi-node-inner {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      min-width: 0;
+    }
+    .asthi-node-avatar {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1.5px solid #d4af37;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.16);
+      flex-shrink: 0;
+    }
+    .asthi-node-clickable {
+      cursor: pointer;
+      border: 2px solid #274e3b;
+      border-bottom: 5px solid #1b3a2b;
+      background: linear-gradient(155deg, #ffffff 0%, #eef9f2 100%);
+      box-shadow: 0 14px 28px rgba(27, 58, 43, 0.18), 0 4px 10px rgba(27, 58, 43, 0.1);
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+    .asthi-node-clickable:hover {
+      animation-play-state: paused;
+      transform: translate(-50%, -50%) translateY(-6px) translateZ(42px) scale(1.06) rotateX(0deg) rotateY(0deg);
+      box-shadow: 0 24px 44px rgba(27, 58, 43, 0.28), 0 0 18px rgba(212, 175, 55, 0.35);
+      border-color: #8b1e1e;
+      border-bottom-color: #631212;
+      z-index: 10;
+    }
+    .asthi-node-static {
+      cursor: default;
+      opacity: 0.94;
+      background: linear-gradient(160deg, #fffdf9 0%, #f7f1e3 100%);
+    }
+    .asthi-count-pill {
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+      flex-shrink: 0;
+      box-shadow: inset 0 -1px 2px rgba(0, 0, 0, 0.08);
+    }
+    .asthi-count-360 { background: #e6f4ec; color: #1b5e3a; }
+    .asthi-count-300 { background: #fef3c7; color: #92400e; }
+
+    /* Top Row: Clickable Core Samhitas (highlighted above) */
+    .asthi-pos-charaka          { left: 20%; top: 17%; animation-delay: 0s; }
+    .asthi-pos-ashtanga_hridaya { left: 50%; top: 14%; animation-delay: -0.7s; }
+    .asthi-pos-sushruta         { left: 80%; top: 17%; animation-delay: -1.4s; }
+    /* Bottom Row: Display-only Samhitas (down below) */
+    .asthi-pos-kashyapa         { left: 14%; top: 82%; animation-delay: -2.0s; }
+    .asthi-pos-bhela            { left: 38%; top: 85%; animation-delay: -2.6s; }
+    .asthi-pos-ashtanga_sangraha{ left: 62%; top: 85%; animation-delay: -3.2s; }
+    .asthi-pos-bhavaprakasha    { left: 86%; top: 82%; animation-delay: -3.8s; }
+
+    /* Module 1: Garbha Animated Mind Map */
+    .garbha-orbit-ring {
+      position: absolute;
+      left: 50%;
+      top: 47%;
+      width: 266px;
+      height: 266px;
+      border-radius: 50%;
+      border: 2px dashed rgba(212, 175, 55, 0.55);
+      box-shadow: 0 0 28px rgba(212, 175, 55, 0.22);
+      pointer-events: none;
+      z-index: 3;
+      transform: translate(-50%, -50%) rotateX(62deg);
+      animation: asthiOrbitSpin 16s linear infinite;
+    }
+    .garbha-center-hub {
+      position: absolute;
+      left: 50%;
+      top: 47%;
+      width: 194px;
+      height: 204px;
+      border-radius: 50%;
+      overflow: hidden;
+      background: #fffaf0;
+      border: 3.5px solid #e5c158;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 6;
+      padding: 0;
+      transform: translate(-50%, -50%);
+      box-shadow:
+        0 26px 46px rgba(19, 42, 30, 0.32),
+        0 10px 18px rgba(74, 44, 24, 0.22),
+        0 0 0 6px rgba(212, 175, 55, 0.16);
+      animation: asthiHub3D 4.2s ease-in-out infinite;
+    }
+    .garbha-center-hub img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 48%;
+      transform: scale(1.06);
+      display: block;
+    }
+    .garbha-node {
+      width: clamp(235px, 26vw, 305px);
+      padding: 11px 14px;
+      align-items: flex-start;
+    }
+    .garbha-pos-0 { left: 16%; top: 18%; animation-delay: 0s; }
+    .garbha-pos-1 { left: 84%; top: 18%; animation-delay: -0.7s; }
+    .garbha-pos-2 { left: 16%; top: 53%; animation-delay: -1.4s; }
+    .garbha-pos-3 { left: 84%; top: 53%; animation-delay: -2.1s; }
+    .garbha-pos-4 { left: 50%; top: 86%; width: clamp(270px, 32vw, 370px); animation-delay: -2.8s; }
+    @keyframes garbhaPulseFlow {
+      from { stroke-dashoffset: 78; }
+      to { stroke-dashoffset: 0; }
+    }
+    .garbha-branch-pulse {
+      stroke-dasharray: 16 62;
+      stroke-linecap: round;
+      animation: garbhaPulseFlow 2.1s linear infinite;
+    }
+    .garbha-formation-box {
+      width: 100%;
+      margin-top: 20px;
+      padding: 20px 22px;
+      background:
+        radial-gradient(ellipse at 50% 52%, rgba(255, 252, 244, 0.98) 0%, rgba(246, 236, 212, 0.85) 55%, rgba(232, 215, 178, 0.78) 100%);
+      border: 1.5px solid var(--gold-border);
+      border-radius: 20px;
+      box-shadow: inset 0 4px 28px rgba(139, 111, 71, 0.14), 0 18px 38px rgba(74, 44, 24, 0.12);
+    }
+
+    @media (max-width: 900px) {
+      .asthi-mindmap-stage {
+        height: auto;
+        padding: 18px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        align-items: center;
+      }
+      .asthi-mindmap-svg, .asthi-orbit-ring, .garbha-orbit-ring { display: none; }
+      .asthi-center-hub {
+        position: static;
+        transform: none;
+        animation: none;
+        width: 140px;
+        height: 140px;
+        margin-bottom: 6px;
+      }
+      .garbha-center-hub {
+        position: static;
+        transform: none;
+        animation: none;
+        width: 168px;
+        height: 178px;
+        margin-bottom: 6px;
+      }
+      .asthi-node, .garbha-node {
+        position: static;
+        transform: none;
+        animation: none;
+        width: 100%;
+        max-width: 420px;
+      }
+      .asthi-node-clickable:hover {
+        transform: translateY(-2px);
+      }
+    }
+

@@ -1,0 +1,21 @@
+# Environment & Secrets
+.env
+backend/config/.env.php
+*.local.php
+
+# Uploaded Audio & User Content
+backend/uploads/shlokas/*.mp3
+!backend/uploads/shlokas/.gitkeep
+!backend/uploads/shlokas/.htaccess
+
+# Logs & Runtime
+*.log
+logs/
+tmp/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
